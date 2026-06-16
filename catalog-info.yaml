@@ -1,0 +1,13 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: demo12
+  description: demo12
+  annotations:
+    github.com/project-slug: udhayakiran-2609/demo12
+    backstage.io/techdocs-ref: dir:.
+    backstage.io/kubernetes-id: demo12
+spec:
+  type: website
+  lifecycle: production
+  owner: group:default/udhayakiran

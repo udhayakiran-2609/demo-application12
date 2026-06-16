@@ -1,0 +1,6 @@
+metadata:
+  name: demo12
+
+spec:
+  destination:
+    namespace: 
